@@ -1,15 +1,14 @@
-# AK v2, sans forcément docker
+# AK v2, without docker
 
-* Utiliser la branche v2 de ak
-* Conseillé de travailler dans un virtualenv
-* dans ak repository, installer la version de dev `pip install -e .`
-* ailleurs dans votre env, `ak` est disponible
-* `ak migrate` prend comme argument le fichier `buildout.cfg` et produit le fichier `spec.yaml`
-* rajouter au fichier `spec.yaml` la branche d'odoo
-* `ak build` prend comme argument le fichier `spec.yaml` et produit le fichier `repo.yaml`
-* `gitaggregate -c repo.yaml` telecharge les branches requises
-* `ak build --links`, print entre autres l'addons path
-* mettre le path dans le fichier de config
-* installer odoo depuis les sources ainsi : `pip install -e .` dans votre env
+* Better to use virtualenv for your project
+* Clone this repo, use v2 branch
+* In ak repository, install dev version `pip install -e .` : anywhere in your env, `ak` is available
+* `ak migrate` produce `spec.yaml` for any `buildout.cfg` file
+* add to `spec.yaml` your odoo branch
+* `ak build` produce `repo.yaml` file if `spec.yaml` is there
+* `gitaggregate -c repo.yaml` download required branches in `external-src` folder
+* `ak build --links`, print the addons path
+* put this path in odoo config file
+* install odoo from sources : `pip install -e .` in your env
 
 
