@@ -9,7 +9,7 @@
 * `gitaggregate -c repo.yaml` download required branches in `external-src` folder
 * `ak build --links`, print the addons path
 * put this path in odoo config file
-* install odoo from sources (from external-src/odoo foolder in your env): `pip install -e .`
+* install odoo from sources (from the external-src/odoo folder in your env): `pip install -e .`
 (you may need to do ```sudo apt-get install libsasl2-dev python-dev libldap2-dev libssl-dev``` before if you have trouble when installing python-ldap such as ```lber.h: No such file or directory```)
 
 
